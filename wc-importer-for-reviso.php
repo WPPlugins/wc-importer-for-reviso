@@ -4,12 +4,11 @@
  * Plugin URI: https://www.ilghera.com/product/woocommerce-importer-for-reviso-premium
  * Description: Connect your store to Reviso and import orders, products, customers and suppliers.
  * Author: ilGhera
- * Version: 0.9.1
- *
+ * Version: 0.9.2
  * Author URI: https://ilghera.com
  * Requires at least: 4.0
- * Tested up to: 5.9
- * WC tested up to: 6
+ * Tested up to: 6.5
+ * WC tested up to: 8
  * Text Domain: wc-importer-for-reviso
  */
 
